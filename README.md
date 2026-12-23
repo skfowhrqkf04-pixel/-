@@ -3,7 +3,7 @@
 서울 중구 퇴계로 384 1층(신당동 247-5), 신당역 8번 출구 충무아트센터 맞은편에 있는
 '신당동 1980 나래족발 동대문직영점'의 공개 홈페이지입니다.
 
-- 주소: https://skfowhrqkf04-pixel.github.io/narae-jokbal/
+- 주소: https://skfowhrqkf04-pixel.github.io/-/
 - 전화: 02-6959-8838
 - 인스타그램: https://www.instagram.com/naraejokbal_ddm/
 
