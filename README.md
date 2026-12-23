@@ -12,4 +12,7 @@
 - `index.html` — 메뉴, 혜택(점심특선·포장 할인), 매장·음식 사진, 고객 후기, 오시는 길·주차 안내
 - `images/` — 매장·음식 사진과 공유용 대표 이미지(`og-cover.jpg`, 1200×630)
 
-GitHub Pages로 `main` 브랜치 루트에서 그대로 호스팅됩니다. 별도 빌드 과정은 없습니다.
+GitHub Pages로 호스팅됩니다. 별도 빌드 과정은 없습니다.
+
+- 소스 브랜치: `main`과 같은 내용을 둔 `gh-pages` 브랜치 루트(현재 Pages 설정)
+- 사이트를 고칠 때는 `main`에 커밋한 뒤 `git push origin main main:gh-pages`로 두 브랜치를 함께 올려 주세요. GitHub 저장소 Settings → Pages에서 Source를 `main` / `/ (root)`로 바꾸면 `gh-pages` 없이 `main`만 올려도 됩니다.
