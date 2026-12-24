@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="images/character.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Hahmlet:wght@400;600;700&family=Noto+Sans+KR:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;700;800&family=Noto+Serif+SC:wght@600;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Hahmlet:wght@400;600;700&family=Noto+Sans+KR:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;600;700;800&family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700;900&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"신당동 1980 나래족발 동대문직영점","alternateName":"나래족발 동대문직영점","url":"https://skfowhrqkf04-pixel.github.io/-/","image":"https://skfowhrqkf04-pixel.github.io/-/images/og-cover.jpg","telephone":"+82-2-6959-8838","servesCuisine":"족발·보쌈","address":{"@type":"PostalAddress","streetAddress":"퇴계로 384 1층","addressLocality":"서울특별시 중구","addressCountry":"KR"},"geo":{"@type":"GeoCoordinates","latitude":37.564853,"longitude":127.014134},"sameAs":["https://www.instagram.com/naraejokbal_ddm/"]}
 </script>
@@ -523,7 +523,7 @@ footer{
   .brand{flex:1 1 0}
   .lang-switch{order:10;flex:1 1 100%;display:flex}
   .lang-switch button{flex:1 1 0;min-height:40px;font-size:14px}
-  html[lang="en"] .brand-name small,html[lang="zh-CN"] .brand-name small{display:none}
+  html[lang="en"] .brand-name small,html[lang="zh-CN"] .brand-name small,html[lang="ja"] .brand-name small{display:none}
 }
 
 /* ── 영문·중문 표기 조정 ───────────────── */
@@ -548,7 +548,24 @@ html[lang="zh-CN"] .plaque{letter-spacing:.06em}
   html[lang="en"] .topcall{padding:0 11px}
 }
 @media (min-width:760px) and (max-width:1099px){
-  html[lang="en"] .brand-name small{display:none}
+  html[lang="en"] .brand-name small,html[lang="zh-CN"] .brand-name small,html[lang="ja"] .brand-name small{display:none}
+}
+
+/* ── 일본어 표기 조정 ──────────────────── */
+html[lang="ja"] body{font-family:'Noto Sans JP','Pretendard','Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:normal;line-break:strict;overflow-wrap:break-word}
+html[lang="ja"] .brand-name,html[lang="ja"] .plaque,html[lang="ja"] .perk h3,html[lang="ja"] .menu-group h3,html[lang="ja"] .facts b,html[lang="ja"] .parking h4,html[lang="ja"] .visit-info h3,html[lang="ja"] .about-char figcaption,html[lang="ja"] .foot-brand,html[lang="ja"] .est,html[lang="ja"] .branch,html[lang="ja"] .hero-plate h1,html[lang="ja"] .menu-name{font-family:'Noto Serif JP','Noto Sans JP',serif}
+html[lang="ja"] .lead,html[lang="ja"] .quote blockquote,html[lang="ja"] .slogan,html[lang="ja"] .foot-slogan{font-family:'Noto Serif JP',serif}
+html[lang="ja"] .brand-name small,html[lang="ja"] .group-tag,html[lang="ja"] .delivery-tag,html[lang="ja"] .badge,html[lang="ja"] .sizes .sz,html[lang="ja"] .perk-kicker,html[lang="ja"] .visit-info h3 span{font-family:'Noto Sans JP','Pretendard',sans-serif}
+html[lang="ja"] .hero-plate h1{font-size:clamp(38px,11.5vw,84px);letter-spacing:.02em}
+html[lang="ja"] .branch{letter-spacing:.16em;padding-left:.16em;font-size:clamp(16px,4.4vw,26px)}
+html[lang="ja"] .est{letter-spacing:.16em}
+html[lang="ja"] .plaque{letter-spacing:.06em;font-size:clamp(22px,5.2vw,32px)}
+html[lang="ja"] .brand-name{letter-spacing:.02em;font-size:19px}
+@media (min-width:760px){
+  html[lang="ja"] .hero-plate h1{font-size:clamp(52px,7.2vw,96px)}
+  html[lang="ja"] .brand-name{font-size:19px}
+  html[lang="ja"] .topnav a{padding:0 9px}
+  html[lang="ja"] .lang-switch button{padding:0 9px}
 }
 </style>
 </head>
@@ -583,6 +600,7 @@ html[lang="zh-CN"] .plaque{letter-spacing:.06em}
       <button type="button" data-lang="ko" aria-pressed="true" lang="ko">한국어</button>
       <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
       <button type="button" data-lang="zh" aria-pressed="false" lang="zh-CN">中文</button>
+      <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
     </div>
   </div>
 </header>
@@ -1070,6 +1088,142 @@ html[lang="zh-CN"] .plaque{letter-spacing:.06em}
     "구글 지도로 열기": ["Open in Google Maps","在谷歌地图打开"],
     "서울특별시 중구 퇴계로 384 1층 (신당동 247-5) · 60평 · 4인 테이블 18개": ["1F, 384 Toegye-ro, Jung-gu, Seoul (247-5 Sindang-dong) · 60 pyeong · 18 four-person tables","首尔特别市中区退溪路384 1层（新堂洞 247-5）· 60坪 · 18张四人桌"]
   };
+  /* 키: 한국어 원문 → 日本語 */
+  var J={
+    "신당동 1980 나래족발 동대문직영점": "新堂洞 1980 ナレチョッパル 東大門直営店",
+    "신당동 1980 나래족발 동대문직영점 — 좋은 사람, 좋은 족발, 여기 나래족발. 서울 중구 퇴계로 384 1층, 02-6959-8838": "新堂洞 1980 ナレチョッパル 東大門直営店 — 良い人、良いチョッパル、ここナレチョッパル。ソウル市中区退渓路384 1階、02-6959-8838",
+    "신당동 1980 나래족발 동대문직영점 맨 위로": "新堂洞 1980 ナレチョッパル 東大門直営店 — ページ最上部へ",
+    "언어 선택": "言語を選択",
+    "나래족발": "ナレチョッパル",
+    "동대문직영점": "東大門直営店",
+    "페이지 안 바로가기": "ページ内リンク",
+    "메뉴": "メニュー",
+    "혜택": "特典",
+    "사진": "写真",
+    "후기": "口コミ",
+    "오시는 길": "アクセス",
+    "매장 전화 걸기 02-6959-8838": "店舗に電話 02-6959-8838",
+    "밤에 불켜진 신당동 1980 나래족발 동대문직영점 매장 정면 외관": "夜に灯りがともる新堂洞 1980 ナレチョッパル 東大門直営店の正面外観",
+    "나래족발 동대문직영점": "ナレチョッパル 東大門直営店",
+    "신당동 1980": "新堂洞 1980",
+    "좋은 사람, 좋은 족발, 여기 나래족발": "良い人、良いチョッパル、ここナレチョッパル",
+    "전화 주문·문의": "電話注文・お問い合わせ",
+    "카카오맵 길찾기": "Kakaoマップで道順",
+    "인스타그램": "Instagram",
+    "60평": "60坪",
+    "넓은 매장": "広々とした店内",
+    "18개": "18卓",
+    "4인 테이블": "4人掛けテーブル",
+    "단체·회식": "団体・宴会",
+    "모임 가능": "対応可",
+    "테이블 오더": "テーブルオーダー",
+    "구비": "設置",
+    "족발을 든 나래족발 돼지 캐릭터": "チョッパルを持つナレチョッパルのブタのキャラクター",
+    "신당동 1980 나래족발 동대문직영점은 60평 넓은 매장에 4인 테이블 18개를 갖춰 단체 모임과 회식도 넉넉하게 받습니다. 테이블 오더로 편하게 주문하세요. 신당역 8번 출구 충무아트센터 맞은편, 횡단보도 건너편에 있습니다.": "新堂洞 1980 ナレチョッパル 東大門直営店は、60坪の広い店内に4人掛けテーブルを18卓備え、団体の集まりや宴会もゆったり承ります。テーブルオーダーで気軽にご注文ください。新堂駅8番出口・忠武アートセンター向かい、横断歩道の向こう側にあります。",
+    "홀에서 드시는 족발·보쌈 메뉴와 배달 전용 1.5인분 혼밥 메뉴": "店内で召し上がるチョッパル・ポッサムメニューと、デリバリー限定の1.5人前お一人様メニュー",
+    "족발 메뉴": "チョッパルメニュー",
+    "홀": "店内",
+    "족발": "チョッパル（豚足の煮込み）",
+    "매일 직접 삶는 100% 국내산 족발 · 바닥에 뼈를 채우지 않는 정직한 양": "毎日手鍋で煮込む100%韓国産チョッパル · 底に骨を敷かない正直な量",
+    "소": "小",
+    "중": "中",
+    "대": "大",
+    "특대": "特大",
+    "35,000원": "₩35,000",
+    "40,000원": "₩40,000",
+    "45,000원": "₩45,000",
+    "50,000원": "₩50,000",
+    "53,000원": "₩53,000",
+    "43,000원": "₩43,000",
+    "47,000원": "₩47,000",
+    "57,000원": "₩57,000",
+    "51,000원": "₩51,000",
+    "9,800원": "₩9,800",
+    "5,000원": "₩5,000",
+    "반반 족발": "ハーフ＆ハーフ チョッパル",
+    "사장님 추천": "店主おすすめ",
+    "족발 + 직화불족": "チョッパル + 直火プルチョッパル",
+    "직화 불족발": "直火プルチョッパル",
+    "직화향 가득한 맛있게 매운 맛": "直火の香ばしさたっぷり、旨辛の味わい",
+    "냉채 족발": "冷菜チョッパル",
+    "다양한 신선한 야채와 톡쏘는 새콤한 겨자소스의 맛남": "新鮮な野菜にピリッと酸っぱいマスタードソースの相性",
+    "보쌈 메뉴": "ポッサムメニュー",
+    "보쌈": "ポッサム（豚肉の蒸し物）",
+    "옵션 · 마늘소스 추가 +2,000원 / 겨울 한정 굴추가 +10,000원": "オプション · ニンニクソース追加 +₩2,000 / 冬季限定 牡蠣追加 +₩10,000",
+    "족보 세트": "チョッポセット",
+    "족발 + 보쌈 구성": "チョッパル + ポッサムの組み合わせ",
+    "보불 세트": "ポプルセット",
+    "보쌈 + 불족 구성": "ポッサム + プルチョッパルの組み合わせ",
+    "모듬 세트": "モドゥムセット（盛り合わせ）",
+    "가성비 최고 스페셜": "コスパ最高のスペシャル",
+    "족발 + 불족 + 보쌈": "チョッパル + プルチョッパル + ポッサム",
+    "배달 전용 메뉴": "デリバリー限定メニュー",
+    "배달의민족 · 쿠팡이츠": "Baemin · Coupang Eats",
+    "1.5인분 혼밥 족발": "1.5人前 お一人様チョッパル",
+    "1.5인분 가브리살 보쌈": "1.5人前 豚トロ ポッサム",
+    "홀에서는 주문할 수 없는 배달 전용 메뉴입니다. 배달의민족 · 쿠팡이츠에서 주문하세요.": "店内ではご注文いただけないデリバリー限定メニューです。Baemin（配達の民族）· Coupang Eatsでご注文ください。",
+    "*후식 팥빙수는 메뉴 다 드시고 말씀해주세요 :)": "※食後のあんこかき氷は、お料理を召し上がり終えてから店員にお声がけください :)",
+    "드시면 더 좋은 것": "さらに嬉しい特典",
+    "홀 메뉴 주문 혜택": "店内メニューご注文特典",
+    "생과일 막국수": "生フルーツマッククス",
+    "순두부 찌개": "ピリ辛スンドゥブチゲ",
+    "후식 팥빙수": "食後のあんこかき氷",
+    "평일 점심특선 · 11:00 ~ 14:00": "平日ランチ特選 · 11:00 ~ 14:00",
+    "족발정식 / 보쌈정식": "チョッパル定食 / ポッサム定食",
+    "평일 점심시간에만 즐기는 알찬 한 상.": "平日のランチタイムにだけ味わえる充実の一食。",
+    "방문포장 혜택": "テイクアウト特典",
+    "매장에서 포장해 가시면 할인과 함께 드립니다.": "店頭でお持ち帰りいただくと、割引とドリンクをサービスします。",
+    "매장과 음식": "店内と料理",
+    "갓 삶은 족발": "できたてのチョッパル",
+    "반반 족발 (족발 + 직화불족)": "ハーフ＆ハーフ チョッパル（チョッパル + 直火プル）",
+    "족발 · 보쌈 한 상": "チョッパル・ポッサムの一卓",
+    "매콤하게 즐기는 한 상": "旨辛を楽しむ一卓",
+    "매일 직접 삶는 족발": "毎日手鍋で煮込むチョッパル",
+    "포장 주문 상차림": "お持ち帰りの盛り付け",
+    "60평 홀 내부": "60坪の店内ホール",
+    "4인 테이블 18개": "4人掛けテーブル18卓",
+    "낮의 매장 외관": "昼の店舗外観",
+    "입구 계단": "入口の階段",
+    "갓 삶아 윤기가 흐르는 족발": "できたてで艶やかなチョッパル",
+    "족발과 직화불족이 함께 나온 반반 족발 한 접시": "チョッパルと直火プルチョッパルが一緒に盛られたハーフ＆ハーフ チョッパル",
+    "족발과 보쌈이 함께 담긴 한 접시": "チョッパルとポッサムを一緒に盛った一皿",
+    "매콤한 직화 불족발이 차려진 식탁": "旨辛の直火プルチョッパルが並ぶ食卓",
+    "주방 술판 위에 갓 삶아 식히는 족발": "厨房のトレーで冷ましているできたてのチョッパル",
+    "족발과 반찬이 포장 용기에 담긴 포장 주문 상차림": "チョッパルとおかずがテイクアウト容器に入ったお持ち帰り",
+    "나무 테이블이 놓인 넓은 홀 내부": "木のテーブルが並ぶ広いホール",
+    "4인 테이블이 나란히 놓인 홀 좌석": "4人掛けテーブルが並ぶホール席",
+    "낮에 바라본 나래족발 매장 외관과 입구 계단": "昼に眺めたナレチョッパルの店舗外観と入口の階段",
+    "따뜻한 조명이 켜진 나래족발 입구 계단": "暖かい照明に照らされたナレチョッパルの入口階段",
+    "고객 후기": "お客様の口コミ",
+    "별점 5.0 만점 행진 · 이름 비공개": "満点5.0の連続 · 匿名",
+    "별점 5.0": "星5.0",
+    "“내 기준 족발 보쌈 원탑! 재방문 10000%”": "“私の中ではチョッパル・ポッサムが断トツNo.1！リピート10000%”",
+    "“족발도 족발인데 막국수가 진짜 찐이네요”": "“チョッパルも絶品だけど、マッククスが本当の主役”",
+    "“혼자 남기지 않고 배불리 먹을 수 있는 1.5인분, 잡내 전혀 없어요”": "“一人で残さずお腹いっぱい食べられる1.5人前、臭みはまったくなし”",
+    "“바닥에 뼈 채우지 않은 정직한 양과 부드러운 식감”": "“底に骨を敷かない正直な量と、やわらかな食感”",
+    "고객 후기 · 이름 비공개": "お客様の口コミ · 匿名",
+    "서울특별시 중구 퇴계로 384 1층": "ソウル特別市中区退渓路384 1階",
+    "(신당동 247-5)": "（新堂洞 247-5）",
+    "신당역 8번 출구 충무아트센터 맞은편 (횡단보도 건너편)": "新堂駅8番出口 忠武アートセンター向かい（横断歩道の向こう側）",
+    "주차 안내": "駐車のご案内",
+    "매장 내 주차는 불가합니다. 인근 공영주차장을 이용해 주세요.": "店舗内の駐車はできません。近くの公営駐車場をご利用ください。",
+    "신당사거리공영주차장": "新堂交差点公営駐車場",
+    "중구 신당동 110-1 · 도보 약 5분": "中区新堂洞110-1 · 徒歩約5分",
+    "신당역 공영주차장": "新堂駅公営駐車場",
+    "중구 신당동 140-29 · 도보 약 10분": "中区新堂洞140-29 · 徒歩約10分",
+    "신당동 1980 나래족발 동대문직영점 위치 지도": "新堂洞 1980 ナレチョッパル 東大門直営店の場所マップ",
+    "카카오맵으로 열기": "Kakaoマップで開く",
+    "구글 지도로 열기": "Googleマップで開く",
+    "서울특별시 중구 퇴계로 384 1층 (신당동 247-5) · 60평 · 4인 테이블 18개": "ソウル特別市中区退渓路384 1階（新堂洞 247-5）· 60坪 · 4人掛けテーブル18卓"
+  };
+  /* 마크업이 섞인 문장의 日本語 */
+  var JH={
+    "lead": "毎日手鍋で煮込む<em>100%韓国産チョッパル</em>。<br>底に骨を敷かない<em>正直な量</em>。",
+    "board.note": "<b>メニューご注文で3品すべてサービス</b> — 生フルーツマッククス + ピリ辛スンドゥブチゲ + 食後のあんこかき氷<br>※食後のあんこかき氷は、お料理を召し上がり終えてから店員にお声がけください :)",
+    "perk.three": "店内メニューご注文で<em>3品すべてサービス</em>",
+    "perk.lunch": "ランチ特選 <strong>₩9,800</strong>",
+    "perk.takeout": "<strong>₩5,000</strong>割引 <span class=\"plus\">+</span> コカ・コーラ500mlプレゼント"
+  };
   /* 마크업이 섞인 문장은 innerHTML 로 바꿔 넣는다 */
   var H={
     "lead": [
@@ -1130,13 +1284,13 @@ html[lang="zh-CN"] .plaque{letter-spacing:.06em}
     }
   })();
   var buttons=document.querySelectorAll('.lang-switch [data-lang]');
-  function pick(key,lang){var t=has(T,key)?T[key]:H[key]; if(!t) return key; return lang==='en'?t[0]:t[1];}
+  function pick(key,lang){if(lang==='ja'){return has(J,key)?J[key]:key;} var t=has(T,key)?T[key]:H[key]; if(!t) return key; return lang==='en'?t[0]:t[1];}
   function setLang(lang,save,updateUrl){
-    if(lang!=='en'&&lang!=='zh') lang='ko';
-    root.setAttribute('lang',lang==='ko'?'ko':(lang==='zh'?'zh-CN':'en'));
+    if(lang!=='en'&&lang!=='zh'&&lang!=='ja') lang='ko';
+    root.setAttribute('lang',lang==='ko'?'ko':(lang==='zh'?'zh-CN':(lang==='ja'?'ja':'en')));
     for(var i=0;i<textItems.length;i++){var it=textItems[i]; it.n.nodeValue=it.pre+(lang==='ko'?it.key:pick(it.key,lang))+it.post;}
     for(var j=0;j<attrItems.length;j++){var a=attrItems[j]; a.el.setAttribute(a.attr,lang==='ko'?a.key:pick(a.key,lang));}
-    for(var k=0;k<htmlItems.length;k++){var hi=htmlItems[k]; hi.el.innerHTML=lang==='ko'?hi.ko:H[hi.key][lang==='en'?0:1];}
+    for(var k=0;k<htmlItems.length;k++){var hi=htmlItems[k]; hi.el.innerHTML=lang==='ko'?hi.ko:(lang==='ja'?JH[hi.key]:H[hi.key][lang==='en'?0:1]);}
     if(titleEl) titleEl.textContent=lang==='ko'?titleKo:pick(TITLE_KEY,lang);
     for(var b=0;b<buttons.length;b++){buttons[b].setAttribute('aria-pressed',buttons[b].getAttribute('data-lang')===lang?'true':'false');}
     if(save){try{localStorage.setItem(LANG_KEY,lang);}catch(e){}}
@@ -1148,11 +1302,12 @@ html[lang="zh-CN"] .plaque{letter-spacing:.06em}
   var q='';
   try{q=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();}catch(e){}
   if(q==='kr'||q==='ko'||q==='korean') q='ko';
-  if(q==='ko'||q==='en'||q==='zh'){
+  if(q==='jp'||q==='ja'||q==='japanese') q='ja';
+  if(q==='ko'||q==='en'||q==='zh'||q==='ja'){
     setLang(q,false,false);
   }else{
     var st=null; try{st=localStorage.getItem(LANG_KEY);}catch(e){}
-    setLang((st==='en'||st==='zh')?st:'ko',false,false);
+    setLang((st==='en'||st==='zh'||st==='ja')?st:'ko',false,false);
   }
 })();
 </script>

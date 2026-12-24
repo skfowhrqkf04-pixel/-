@@ -10,7 +10,7 @@
 ## 구성
 
 - `index.html` — 메뉴, 혜택(점심특선·포장 할인), 매장·음식 사진, 고객 후기, 오시는 길·주차 안내
-  - 상단의 `한국어 | EN | 中文` 버튼으로 언어 전환(URL `?lang=en` / `?lang=zh`, `localStorage` `narae-lang`에 저장, 기본 한국어)
+  - 상단의 `한국어 | EN | 中文 | 日本語` 버튼으로 언어 전환(URL `?lang=en` / `?lang=zh` / `?lang=ja`, `localStorage` `narae-lang`에 저장, 기본 한국어)
 - `images/` — 매장·음식 사진과 공유용 대표 이미지(`og-cover.jpg`, 1200×630)
 
 GitHub Pages로 호스팅됩니다. 별도 빌드 과정은 없습니다.
